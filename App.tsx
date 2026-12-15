@@ -101,6 +101,7 @@ export default function App() {
   const gridRef = useRef<Cell[][]>([]);
   const pathRef = useRef<Coord[]>([]);
   const turnRef = useRef(0);
+  const gamesPlayedRef = useRef(0);
   const scoreRef = useRef(0);
   const bestScoreRef = useRef(0);
   const lastMergeTimeRef = useRef(0);
@@ -519,7 +520,7 @@ export default function App() {
                 {gameOverReason === 'bomb' ? 'DEFUSE BOMB & CONTINUE • WATCH AD' : 'SHUFFLE & REVIVE • WATCH AD'}
               </Text>
             </TouchableOpacity>
-            <TouchableOpacity style={styles.secondaryAction} onPress={initGame}>
+            <TouchableOpacity style={styles.secondaryAction} onPress={handlePlayAgainWithInterstitial}>
               <Text style={styles.secondaryActionText}>PLAY AGAIN</Text>
             </TouchableOpacity>
           </View>
