@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "TimeBoom2248",
+    "slug": "TimeBoom2248",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#070A12"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dadapapa.timeboom2248"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#070A12"
+      },
+      "package": "com.dadapapa.timeboom2248"
+    },
+    "plugins": [
+      "expo-audio"
+    ]
+  }
+}
