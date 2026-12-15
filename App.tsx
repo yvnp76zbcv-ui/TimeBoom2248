@@ -102,6 +102,7 @@ export default function App() {
   const pathRef = useRef<Coord[]>([]);
   const turnRef = useRef(0);
   const gamesPlayedRef = useRef(0);
+  const gamesPlayedRef = useRef(0);
   const scoreRef = useRef(0);
   const bestScoreRef = useRef(0);
   const lastMergeTimeRef = useRef(0);
